@@ -17,7 +17,7 @@ export default function Hero() {
         Tech Enthusiast · AI Intern @ Accukhoj Technologies · Editorial Head @ MUJ Toppers
       </p>
       <a
-        href="/Anuj_Bhardwaj_Resume.pdf"
+        href="/resume.pdf"
         download
         className="bg-purple-600 px-6 py-3 rounded-xl hover:bg-purple-700 transition shadow-lg shadow-purple-900/40"
       >
